@@ -12,10 +12,15 @@ A short overview of pixel art history and its artistic significance. Includes an
 🔧 Project Structure
 ARTPOPix/
 │
+
 ├── index.html        # homepage
+
 ├── strana1.html      # additional view / section
+
 ├── strana2.html      # history and gallery
+
 ├── style.css         # main stylesheet
+
 └── images/           # image folder (must be extracted from ZIP!)
 
 ⚠️ Important – Images
@@ -26,11 +31,12 @@ Before running the site, you must extract the ZIP so that the folder images/ is 
 
 If the ZIP is not extracted, the site will only display text without graphics.
 
-<img width="1920" height="907" alt="Screenshot (442)" src="https://github.com/user-attachments/assets/2e5519ab-3d36-4c8d-9054-58f822cafc13" />
-<img width="1920" height="913" alt="Screenshot (441)" src="https://github.com/user-attachments/assets/1829d696-351b-4884-b6e3-fa0ba6318186" />
-<img width="1920" height="874" alt="Screenshot (440)" src="https://github.com/user-attachments/assets/e8ddb26a-7bc9-4296-b32b-1286b1304636" />
-<img width="1920" height="910" alt="Screenshot (439)" src="https://github.com/user-attachments/assets/0b80f76d-dda8-47ea-a1b9-0a917a72a877" />
 <img width="1920" height="891" alt="Screenshot (438)" src="https://github.com/user-attachments/assets/8dff91a8-93c4-4d0e-887f-b470a1aa43a1" />
+<img width="1920" height="910" alt="Screenshot (439)" src="https://github.com/user-attachments/assets/0b80f76d-dda8-47ea-a1b9-0a917a72a877" />
+<img width="1920" height="874" alt="Screenshot (440)" src="https://github.com/user-attachments/assets/e8ddb26a-7bc9-4296-b32b-1286b1304636" />
+<img width="1920" height="913" alt="Screenshot (441)" src="https://github.com/user-attachments/assets/1829d696-351b-4884-b6e3-fa0ba6318186" />
+<img width="1920" height="907" alt="Screenshot (442)" src="https://github.com/user-attachments/assets/2e5519ab-3d36-4c8d-9054-58f822cafc13" />
+
 
 🚀 How to Run
 
